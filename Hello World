@@ -1,0 +1,11 @@
+# Hello World
+
+This is my first public repository on GitHub!
+
+## About
+Just a simple project to say hello to the world. This marks the beginning of my journey on GitHub.
+
+## How to Run
+
+```bash
+python hello.py
